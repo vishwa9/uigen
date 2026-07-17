@@ -1,7 +1,23 @@
 {
   "permissions": {
     "allow": [
-      "Bash(lsof -i :3000 -sTCP:LISTEN -t)"
+      "Bash(lsof -i :3000 -sTCP:LISTEN -t)",
+      "Bash(npx vitest *)",
+      "Bash(npm audit *)",
+      "Bash(npm view *)",
+      "Bash(python3 -c \"import json,sys; v=json.load\\(sys.stdin\\); print\\(v[:5]\\); print\\('...'\\); print\\([x for x in v if x.startswith\\('2.2'\\)]\\)\")",
+      "Bash(cp package-lock.json /private/tmp/claude-501/-Users-vishwajeetchauhan-Documents-uigen/87b2e7bf-d28f-4c7c-bd94-632354d6cceb/scratchpad/package-lock.json.bak)",
+      "Bash(npm update *)",
+      "Bash(python3 -c \"import json,sys; v=json.load\\(sys.stdin\\); print\\(v[-15:]\\)\")",
+      "Bash(git checkout *)",
+      "Bash(npm ci *)",
+      "Bash(xargs -I{} echo {})",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(npm run *)",
+      "Skill(claude-in-chrome)",
+      "mcp__playwright",
+      "Bash(git -C /Users/vishwajeetchauhan/Documents/uigen log --oneline -- .github/workflows/claude.yml)"
     ]
   }
 }
